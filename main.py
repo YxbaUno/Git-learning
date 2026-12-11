@@ -1,3 +1,3 @@
 print('Hello, team')
 def greet(name):
-return f"Hi, {name}!"
+    return f"Hi, {name}!"
