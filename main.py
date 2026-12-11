@@ -1,4 +1,4 @@
 # Main branch update
-print('Hello, class')
+print('Hello, world')
 def greet(name):
     return f"Hi, {name}!"
