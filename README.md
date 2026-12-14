@@ -12,3 +12,4 @@ This repository is created for learning Git and GitHub.
 
 Practice commits, branches, merging,
 and conflict resolution.
+Git practice project
